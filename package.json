@@ -1,0 +1,13 @@
+{
+  "description": "Backend PUN Toko: API toko untuk APK Admin + APK Pembeli (barang/jasa, promosi, maintenance, dashboard pembeli, pesanan e-wallet). Fokus toko saja, tanpa AI Agent.",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "server.js",
+  "name": "pun-cloud-server",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "version": "2.0.0"
+}
