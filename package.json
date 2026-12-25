@@ -1,0 +1,13 @@
+{
+  "description": "Backend cloud PUN: kontrol AI Agent Coder (auth, limit, proxy AI) + PUN Toko (APK Admin/Pembeli, barang/jasa, promosi, maintenance, pesanan e-wallet).",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "server.js",
+  "name": "pun-cloud-server",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "version": "1.1.0"
+}
